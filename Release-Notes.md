@@ -28,3 +28,9 @@
  * Allow build with the Microsoft Visual Studio C compiler (thanks to Chun-wei Fan)
  * Use thread-safe API to initialize global constants
  * Add projection API to `graphene_matrix_t`
+
+## 1.0
+
+### Changes in 1.0.0
+
+ * Initial stable release
