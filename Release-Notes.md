@@ -1,5 +1,10 @@
 ## 1.2
 
+### Changes in 1.2.6
+
+ * Fix an embarrassing bug in `graphene_quaternion_invert()` (Issue #42)
+ * Fix building without gtk-doc
+
 ### Changes in 1.2.4
 
  * Fix a typo in the Graphene versioning macros
