@@ -2,7 +2,7 @@
 
 ### Changes in 1.2.6
 
- * Fix an embarrassing bug in `graphene_quaternion_invert()` (Issue #42)
+ * Fix an embarrassing bug in `graphene_quaternion_invert()` (Issue #41)
  * Fix building without gtk-doc
 
 ### Changes in 1.2.4
