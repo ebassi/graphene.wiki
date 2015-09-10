@@ -1,5 +1,10 @@
 ## 1.2
 
+### Changes in 1.2.8
+
+ * Fix generating the introspection data on non-GNU systems (Issue #42)
+ * Fix affine/2D matrix detection and initialization
+
 ### Changes in 1.2.6
 
  * Fix an embarrassing bug in `graphene_quaternion_invert()` (Issue #41)
