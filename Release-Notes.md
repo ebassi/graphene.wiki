@@ -1,5 +1,9 @@
 ## 1.2
 
+### Changes in 1.2.10
+
+ * Avoid false positives in the affine/2D matrix detection, due to excessive rounding
+
 ### Changes in 1.2.8
 
  * Fix generating the introspection data on non-GNU systems (Issue #42)
