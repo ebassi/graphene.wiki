@@ -1,25 +1,25 @@
 ## 1.2
 
-### Changes in 1.2.10
+### Changes in 1.2.10 (2015-09-10)
 
  * Avoid false positives in the affine/2D matrix detection, due to excessive rounding
 
-### Changes in 1.2.8
+### Changes in 1.2.8 (2015-09-10)
 
  * Fix generating the introspection data on non-GNU systems (Issue #42)
  * Fix affine/2D matrix detection and initialization
 
-### Changes in 1.2.6
+### Changes in 1.2.6 (2015-08-14)
 
  * Fix an embarrassing bug in `graphene_quaternion_invert()` (Issue #41)
  * Fix building without gtk-doc
 
-### Changes in 1.2.4
+### Changes in 1.2.4 (2015-08-12)
 
  * Fix a typo in the Graphene versioning macros
  * Work around issues in the GObject Introspection scanner that generated warnings when trying to introspect system headers or compiler extension syntax
 
-### Changes in 1.2.2
+### Changes in 1.2.2 (2015-03-31)
 
  * Fix build with Microsoft Visual Studio (thanks to Chun-wei Fan)
  * Fix build on Android (thanks to Nicholas Dufresne)
@@ -28,7 +28,7 @@
  * Clarify the behaviour of `graphene_matrix_t` when interpolating uninitialized matrices
  * Fix the affine/2D matrix conversion in `graphene_matrix_t`
 
-### Changes in 1.2.0
+### Changes in 1.2.0 (2015-01-26)
 
  * Fix `graphene_quaternion_t` initialization (thanks to Alex Larsson)
  * Fix `graphene_matrix_t` look_at method (thanks to Alex Larsson)
