@@ -45,6 +45,6 @@
 
 ## 1.0
 
-### Changes in 1.0.0
+### Changes in 1.0.0 (2014-09-25)
 
  * Initial stable release
